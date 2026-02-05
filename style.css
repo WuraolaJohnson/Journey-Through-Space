@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0f172a);
+  background-repeat: no-repeat;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+header {
+  text-align: center;
+  margin: 2em 0 4em;
+}
+header .para {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+header .para i {
+  font-size: 1.5rem;
+  color: #60a5fa;
+}
+header .para span {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+header h1 {
+  font-size: 4em;
+  font-weight: 900;
+  background: linear-gradient(to right, #60a5fa, white);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+header p {
+  font-size: 1.25rem;
+  color: #cbd5e1;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+}
+header .btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+header .btns button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.875rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+header .btns button:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+header .btns a {
+  color: #cbd5e1;
+  text-decoration: none;
+  border: 1px solid #334155;
+  padding: 0.875rem 2rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+header .btns a:hover {
+  background: rgba(203, 213, 225, 0.1);
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+.services .card {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid #334155;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.services .card:hover {
+  border-color: #3b82f6;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(29, 78, 216, 0.2);
+}
+.services .card .iconCon {
+  background: rgba(59, 130, 246, 0.1);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+}
+.services .card .iconCon i {
+  font-size: 1.5rem;
+  color: #60a5fa;
+}
+.services .card .title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: white;
+}
+.services .card .cardContent {
+  color: #94a3b8;
+  font-size: 0.95rem;
+}
+
+.achievements {
+  margin-bottom: 4rem;
+}
+.achievements h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 3rem;
+  color: white;
+}
+.achievements ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.achievements ul li {
+  text-align: center;
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid #334155;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+.achievements ul li .amount {
+  font-size: 3rem;
+  font-weight: 900;
+  background: linear-gradient(to right, #60a5fa, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+.achievements ul li .content {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 3rem 1rem;
+  border-top: 1px solid #334155;
+  margin-top: 2rem;
+}
+footer p {
+  font-size: 1.25rem;
+  color: #cbd5e1;
+  font-style: italic;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  main {
+    padding: 1.5rem 1rem;
+  }
+  header {
+    margin: 1em 0 3em;
+  }
+  header h1 {
+    font-size: 2.5em;
+  }
+  header p {
+    font-size: 1.1rem;
+    padding: 0 1rem;
+  }
+  header .btns {
+    flex-direction: column;
+    align-items: center;
+  }
+  header .btns button, header .btns a {
+    width: 100%;
+    max-width: 300px;
+  }
+  .services {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .services .card {
+    padding: 1.5rem;
+  }
+  .achievements h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+  .achievements ul {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .achievements ul li {
+    padding: 1.5rem;
+  }
+  .achievements ul li .amount {
+    font-size: 2.5rem;
+  }
+  footer {
+    padding: 2rem 1rem;
+  }
+  footer p {
+    font-size: 1.1rem;
+  }
+}
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2em;
+  }
+  header p {
+    font-size: 1rem;
+  }
+  .achievements ul li .amount {
+    font-size: 2rem;
+  }
+}/*# sourceMappingURL=style.css.map */

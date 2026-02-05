@@ -1,0 +1,314 @@
+// Color Variables
+$blue_1: #1d4ed8;
+$blue_2: #2563eb;
+$blue_3: #3b82f6;
+$blue_4: #60a5fa;
+$base: white;
+$slate_1: #0f172a;
+$slate_2: #1e293b;
+$slate_3: #334155;
+$slate_4: #94a3b8;
+$slate_5: #cbd5e1;
+
+// Base Reset
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+// Body Styles
+body {
+  background: linear-gradient(135deg, $slate_1, $slate_2, $slate_1);
+  background-repeat: no-repeat;
+  color: $base;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+// Main Container
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+// Header Section
+header {
+  text-align: center;
+  margin: 2em 0 4em;
+
+  .para {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    
+    i {
+      font-size: 1.5rem;
+      color: $blue_4;
+    }
+    
+    span {
+      font-size: 1.1rem;
+      color: $slate_4;
+      letter-spacing: 0.5px;
+    }
+  }
+
+  h1 {
+    font-size: 4em;
+    font-weight: 900;
+    background: linear-gradient(to right, $blue_4, $base);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+
+  p {
+    font-size: 1.25rem;
+    color: $slate_5;
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+  }
+
+  .btns {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    button {
+      background: $blue_3;
+      color: $base;
+      border: none;
+      padding: 0.875rem 2rem;
+      border-radius: 0.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      
+      &:hover {
+        background: $blue_2;
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba($blue_3, 0.3);
+      }
+    }
+
+    a {
+      color: $slate_5;
+      text-decoration: none;
+      border: 1px solid $slate_3;
+      padding: 0.875rem 2rem;
+      border-radius: 0.5rem;
+      font-size: 1rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      
+      &:hover {
+        background: rgba($slate_5, 0.1);
+        border-color: $slate_5;
+        transform: translateY(-2px);
+      }
+    }
+  }
+}
+
+// Services Section
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+
+  .card {
+    background: rgba($slate_2, 0.6);
+    border: 1px solid $slate_3;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    
+    &:hover {
+      border-color: $blue_3;
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba($blue_1, 0.2);
+    }
+
+    .iconCon {
+      background: rgba($blue_3, 0.1);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+      
+      i {
+        font-size: 1.5rem;
+        color: $blue_4;
+      }
+    }
+
+    .title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+      color: $base;
+    }
+
+    .cardContent {
+      color: $slate_4;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+// Achievements Section
+.achievements {
+  margin-bottom: 4rem;
+
+  h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 3rem;
+    color: $base;
+  }
+
+  ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+
+    li {
+      text-align: center;
+      background: rgba($slate_2, 0.6);
+      border: 1px solid $slate_3;
+      border-radius: 1rem;
+      padding: 2rem;
+
+      .amount {
+        font-size: 3rem;
+        font-weight: 900;
+        background: linear-gradient(to right, $blue_4, $blue_2);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 0.5rem;
+      }
+
+      .content {
+        color: $slate_4;
+        font-size: 1.1rem;
+      }
+    }
+  }
+}
+
+// Footer
+footer {
+  text-align: center;
+  padding: 3rem 1rem;
+  border-top: 1px solid $slate_3;
+  margin-top: 2rem;
+
+  p {
+    font-size: 1.25rem;
+    color: $slate_5;
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.8;
+  }
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+  main {
+    padding: 1.5rem 1rem;
+  }
+
+  header {
+    margin: 1em 0 3em;
+
+    h1 {
+      font-size: 2.5em;
+    }
+
+    p {
+      font-size: 1.1rem;
+      padding: 0 1rem;
+    }
+
+    .btns {
+      flex-direction: column;
+      align-items: center;
+      
+      button, a {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    
+    .card {
+      padding: 1.5rem;
+    }
+  }
+
+  .achievements {
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+    
+    ul {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+      
+      li {
+        padding: 1.5rem;
+        
+        .amount {
+          font-size: 2.5rem;
+        }
+      }
+    }
+  }
+
+  footer {
+    padding: 2rem 1rem;
+    
+    p {
+      font-size: 1.1rem;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    h1 {
+      font-size: 2em;
+    }
+    
+    p {
+      font-size: 1rem;
+    }
+  }
+
+  .achievements {
+    ul li .amount {
+      font-size: 2rem;
+    }
+  }
+}
